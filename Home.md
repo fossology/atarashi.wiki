@@ -28,6 +28,8 @@ The following steps then are applied to a file and comparing it with all license
   * Summing up all values results in a score for a relation of `l` and the actual `l_i`
 * All scores form a list, then the highest score refers to the best matching `l_i`
 
+
+
 ### Weight Calculation
 
 We consider a coefficient to apply a weight for the individual words:
