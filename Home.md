@@ -28,7 +28,7 @@ The following steps then are applied to a file and comparing it with all license
   * Summing up all values results in a score for a relation of `l` and the actual `l_i`
 * All scores form a list, then the highest score refers to the best matching `l_i`
 
-
+$\sum_{i=1}^{10} t_i$
 
 ### Weight Calculation
 
@@ -40,3 +40,7 @@ We consider a coefficient to apply a weight for the individual words:
 Then the coefficient is more then zero, indicating a generally license relevant word. It will be high avlue for a words that matches a particular license text (e.g. `info-zip`) and it be low for popular terms in the specific domain of licensing (e.g. `distribution`). 
 
 For the actual calculation of this coefficient, the calculation of term frequency is required. but at the same time, for the recognition of a particular license text, the inverse term frequency is required to distinguish license specific terms for general license text term. Thus, the coefficient is calculated using the tf-idf statistics (https://en.wikipedia.org/wiki/Tf–idf).
+
+### Open Points
+
+* Would we need normalization in text mining, like making statistics independent from document length. Could be good or unfortunate because the length of a license text represents also a characteristic.
