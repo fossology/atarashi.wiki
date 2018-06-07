@@ -37,4 +37,6 @@ We consider a coefficient to apply a weight for the individual words:
 
 Then the coefficient is more then zero, indicating a generally license relevant word. It will be high avlue for a words that matches a particular license text (e.g. `info-zip`) and it be low for popular terms in the specific domain of licensing (e.g. `distribution`). 
 
-For the actual calculation of this coeeficient, the calculation of term frequency is required. but at the same time, for the recognition of a particular license text, the inverse term frequency is required to distinguish license specific terms for general license text term. Thus, the coefficient is calculated using the tf-idf statistics (https://en.wikipedia.org/wiki/Tf–idf). 
+For the actual calculation of this coefficient, the calculation of term frequency is required. but at the same time, for the recognition of a particular license text, the inverse term frequency is required to distinguish license specific terms for general license text term. Thus, the coefficient is calculated using the tf-idf statistics (https://en.wikipedia.org/wiki/Tf–idf).
+
+The individual coefficient is specific to a `l_i`, because how specific a word is to a particular `l_i` depends on the `l_i`itself. Therefore the coefficients for the score calculation are new at every relation between `f` and a particular `l_i`.
