@@ -35,9 +35,9 @@ We consider a coefficient to apply a weight for the individual words:
 * is it license relevant in general opposed to normal English langauge (or generally the normal context of a software distribution)
 * is it relevant just for a particular license text.
 
-Then the coefficient is more then zero, indicating a generally license relevant word. It will be high avlue for a words that matches a particular license text (e.g. `info-zip`) and it be low for popular terms in the specific domain of licensing (e.g. `distribution`). 
+Then the coefficient is more then zero, indicating a generally license relevant word. It will be high value for a words that matches a particular license text (e.g. `info-zip`) and it be low for popular terms in the specific domain of licensing (e.g. `distribution`). 
 
-For the actual calculation of this coefficient, the calculation of term frequency is required. but at the same time, for the recognition of a particular license text, the inverse term frequency is required to distinguish license specific terms for general license text term. Thus, the coefficient is calculated using the tf-idf statistics (https://en.wikipedia.org/wiki/Tf–idf).
+For the actual calculation of this coefficient, the calculation of term frequency is required. but at the same time, for the recognition of a particular license text, the inverse document frequency is required to distinguish license specific terms from general license text term. Thus, the coefficient is calculated using the tf-idf statistics (https://en.wikipedia.org/wiki/Tf–idf).
 
 ### Open Points
 
