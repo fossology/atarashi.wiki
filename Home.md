@@ -19,11 +19,11 @@ In order to determine license relevant texts and also particluar licenses, there
 
 The following steps then are applied to a file and comparing it with all license files:
 
-* For a given `f`, a so called frequency of words is calculated
+* For a given `f`, a so-called frequency of words is calculated
 * For this frequency, a score is calculated which is looped over all `l_i` of `L`
   * Considering every word found, meaning to loop over all words:
     * The minimum of two, first based on the occurrence in file and second the occurrence in the actual `l_i` of `L`
-    * Then a coeeficient (see below how to calculate the weight) is applied to that element 
+    * Then a TF-IDF coefficient (see below how to calculate the weight) is applied to that element 
     * This results in a value
   * Summing up all values results in a score for a relation of `l` and the actual `l_i`
 * All scores form a list, then the highest score refers to the best matching `l_i`
