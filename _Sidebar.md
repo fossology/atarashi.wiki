@@ -13,8 +13,8 @@
 
 ### Documentation
 
-* [User Documentation](https://github.com/fossology/atarashi/wiki#user-documentation)
-* [Developer Documentation](https://github.com/fossology/atarashi/wiki#developer-documentation)
+* [User Documentation](https://github.com/fossology/atarashi/wiki#user-documentation-technologist)
+* [Developer Documentation](https://github.com/fossology/atarashi/wiki#developer-documentation-technologist)
 
 ### Google Summer of Code
 
